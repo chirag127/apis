@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 215,
+  "count": 216,
   "records": [
     {
       "ident": "LR79",
@@ -2795,6 +2795,19 @@
       "elevation": null,
       "country": "RO",
       "municipality": null,
+      "scheduledService": "no"
+    },
+    {
+      "ident": "RO-0181",
+      "iata": null,
+      "icao": null,
+      "name": "Poienarii Burchii Aerodrome",
+      "type": "small_airport",
+      "lat": 44.776436,
+      "lon": 25.97794,
+      "elevation": 390,
+      "country": "RO",
+      "municipality": "Poienarii Burchii",
       "scheduledService": "no"
     }
   ]

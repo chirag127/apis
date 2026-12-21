@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 55,
+  "count": 56,
   "records": [
     {
       "ident": "GE-0001",
@@ -533,6 +533,19 @@
       "elevation": 1887,
       "country": "GE",
       "municipality": "Vaziani",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "GE-0042",
+      "iata": null,
+      "icao": null,
+      "name": "Ambassadori Aviation Village",
+      "type": "small_airport",
+      "lat": 41.629992,
+      "lon": 45.676042,
+      "elevation": null,
+      "country": "GE",
+      "municipality": "Kachreti",
       "scheduledService": "no"
     },
     {

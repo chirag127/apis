@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 169,
+  "count": 170,
   "records": [
     {
       "ident": "GR-0001",
@@ -1430,6 +1430,19 @@
       "elevation": null,
       "country": "GR",
       "municipality": null,
+      "scheduledService": "no"
+    },
+    {
+      "ident": "GR-0111",
+      "iata": null,
+      "icao": null,
+      "name": "Ano Poroia Heliport",
+      "type": "heliport",
+      "lat": 41.26838,
+      "lon": 23.028099,
+      "elevation": 608,
+      "country": "GR",
+      "municipality": "Ano Poroia",
       "scheduledService": "no"
     },
     {

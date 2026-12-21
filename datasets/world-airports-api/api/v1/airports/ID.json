@@ -1279,7 +1279,7 @@
     {
       "ident": "ID-0100",
       "iata": null,
-      "icao": null,
+      "icao": "WAJP",
       "name": "Oklip Airstrip",
       "type": "small_airport",
       "lat": -4.762095,
@@ -4284,7 +4284,7 @@
       "iata": null,
       "icao": null,
       "name": "Old Nabire Airport",
-      "type": "medium_airport",
+      "type": "closed",
       "lat": -3.368586,
       "lon": 135.496702,
       "elevation": 20,

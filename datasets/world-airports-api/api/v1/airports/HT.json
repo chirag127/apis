@@ -127,7 +127,7 @@
       "type": "small_airport",
       "lat": 19.5375,
       "lon": -71.72861,
-      "elevation": null,
+      "elevation": 124,
       "country": "HT",
       "municipality": "Ouanaminthe",
       "scheduledService": "no"

@@ -3332,7 +3332,7 @@
     },
     {
       "ident": "NZOU",
-      "iata": "OAM",
+      "iata": null,
       "icao": "NZOU",
       "name": "Oamaru Airport",
       "type": "medium_airport",
@@ -3340,7 +3340,7 @@
       "lon": 171.082001,
       "elevation": 99,
       "country": "NZ",
-      "municipality": null,
+      "municipality": "Oamaru",
       "scheduledService": "no"
     },
     {
@@ -3596,8 +3596,8 @@
       "icao": null,
       "name": "Rotorua Lakes Water Aerodrome",
       "type": "seaplane_base",
-      "lat": -38.08330154418945,
-      "lon": 176.26699829101562,
+      "lat": -38.129,
+      "lon": 176.2531,
       "elevation": null,
       "country": "NZ",
       "municipality": "Lake Rotorua",

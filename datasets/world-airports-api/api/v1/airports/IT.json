@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 1158,
+  "count": 1159,
   "records": [
     {
       "ident": "IT-0001",
@@ -13195,6 +13195,19 @@
       "elevation": null,
       "country": "IT",
       "municipality": "Comune di Cambiano",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "IT-1020",
+      "iata": null,
+      "icao": null,
+      "name": "Aremogna",
+      "type": "heliport",
+      "lat": 41.820455,
+      "lon": 14.03748,
+      "elevation": null,
+      "country": "IT",
+      "municipality": null,
       "scheduledService": "no"
     },
     {

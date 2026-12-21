@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 116,
+  "count": 117,
   "records": [
     {
       "ident": "DA10",
@@ -1508,6 +1508,19 @@
       "elevation": 459,
       "country": "DZ",
       "municipality": "Oran",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "DZ-0057",
+      "iata": null,
+      "icao": null,
+      "name": "Dr. Amir Mohamed Benaissa Military Hospital Heliport",
+      "type": "heliport",
+      "lat": 35.670321,
+      "lon": -0.670802,
+      "elevation": 430,
+      "country": "DZ",
+      "municipality": null,
       "scheduledService": "no"
     }
   ]

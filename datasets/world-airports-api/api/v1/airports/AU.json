@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 2795,
+  "count": 2796,
   "records": [
     {
       "ident": "AGY",
@@ -10507,6 +10507,19 @@
       "scheduledService": "no"
     },
     {
+      "ident": "AU-0814",
+      "iata": null,
+      "icao": "YXVH",
+      "name": "Victorian Heart Hospital Melbourne Helistop.",
+      "type": "heliport",
+      "lat": -37.912567,
+      "lon": 145.139981,
+      "elevation": 420,
+      "country": "AU",
+      "municipality": "Clayton",
+      "scheduledService": "no"
+    },
+    {
       "ident": "AU-AGW",
       "iata": "AGW",
       "icao": null,
@@ -13045,13 +13058,13 @@
       "ident": "YBGD",
       "iata": "OCM",
       "icao": "YBGD",
-      "name": "Boolgeeda",
+      "name": "Boolgeeda Airport",
       "type": "small_airport",
-      "lat": -22.541111,
-      "lon": 117.269444,
+      "lat": -22.540311,
+      "lon": 117.269485,
       "elevation": 1871,
       "country": "AU",
-      "municipality": null,
+      "municipality": "Brockman 4 mine",
       "scheduledService": "no"
     },
     {
@@ -21689,15 +21702,15 @@
     {
       "ident": "YKDD",
       "iata": "OOD",
-      "icao": null,
-      "name": "Koodaideri Mine Airport",
+      "icao": "YKDD",
+      "name": "Gudai Darri Mine Airport",
       "type": "small_airport",
       "lat": -22.504291,
       "lon": 119.07683,
       "elevation": 1473,
       "country": "AU",
-      "municipality": "Koodaideri Mine",
-      "scheduledService": "no"
+      "municipality": "Gudai Darri Mine",
+      "scheduledService": "yes"
     },
     {
       "ident": "YKDI",

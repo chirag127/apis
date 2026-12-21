@@ -436,7 +436,7 @@
       "iata": null,
       "icao": null,
       "name": "Mountshannon Seaplane Base",
-      "type": "seaplane_base",
+      "type": "closed",
       "lat": 52.9305,
       "lon": -8.4245,
       "elevation": 103,

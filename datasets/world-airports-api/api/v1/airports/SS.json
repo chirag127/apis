@@ -1297,7 +1297,7 @@
       "type": "small_airport",
       "lat": 6.55304,
       "lon": 30.033899,
-      "elevation": null,
+      "elevation": 1414,
       "country": "SS",
       "municipality": "Akot",
       "scheduledService": "no"

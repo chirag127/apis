@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 91,
+  "count": 90,
   "records": [
     {
       "ident": "CZJ",
@@ -858,19 +858,6 @@
       "elevation": 18,
       "country": "PA",
       "municipality": "Nusatupo",
-      "scheduledService": "no"
-    },
-    {
-      "ident": "PA-0029",
-      "iata": null,
-      "icao": null,
-      "name": "Wannukandi Airport",
-      "type": "small_airport",
-      "lat": 9.273166,
-      "lon": -78.139873,
-      "elevation": 13,
-      "country": "PA",
-      "municipality": "Wannukandi",
       "scheduledService": "no"
     },
     {

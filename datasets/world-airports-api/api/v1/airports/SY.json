@@ -260,7 +260,7 @@
       "elevation": 157,
       "country": "SY",
       "municipality": "Latakia",
-      "scheduledService": "yes"
+      "scheduledService": "no"
     },
     {
       "ident": "OSPR",
@@ -699,7 +699,7 @@
       "type": "heliport",
       "lat": 35.470253,
       "lon": 35.91913,
-      "elevation": null,
+      "elevation": 212,
       "country": "SY",
       "municipality": "Istamo",
       "scheduledService": "no"

@@ -98,7 +98,7 @@
       "iata": "OHD",
       "icao": "LWOH",
       "name": "Ohrid St. Paul the Apostle Airport",
-      "type": "large_airport",
+      "type": "medium_airport",
       "lat": 41.18,
       "lon": 20.7423,
       "elevation": 2313,

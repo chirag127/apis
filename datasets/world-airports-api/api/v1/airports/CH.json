@@ -928,7 +928,7 @@
     {
       "ident": "LSMM",
       "iata": null,
-      "icao": null,
+      "icao": "LSMM",
       "name": "Meiringen Air Base",
       "type": "small_airport",
       "lat": 46.742324,
@@ -980,7 +980,7 @@
     {
       "ident": "LSPD",
       "iata": null,
-      "icao": null,
+      "icao": "LSPD",
       "name": "Dittingen Airfield",
       "type": "small_airport",
       "lat": 47.438599,
@@ -993,7 +993,7 @@
     {
       "ident": "LSPF",
       "iata": null,
-      "icao": null,
+      "icao": "LSPF",
       "name": "Schmerlat Airfield",
       "type": "small_airport",
       "lat": 47.690203,

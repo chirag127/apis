@@ -539,7 +539,7 @@
       "ident": "ENGM",
       "iata": "OSL",
       "icao": "ENGM",
-      "name": "Oslo-Gardermoen International Airport",
+      "name": "Oslo Airport",
       "type": "large_airport",
       "lat": 60.193901,
       "lon": 11.1004,
@@ -3958,13 +3958,13 @@
       "ident": "NO-0130",
       "iata": null,
       "icao": null,
-      "name": "Torod Airstrip",
+      "name": "Torød Airstrip",
       "type": "small_airport",
-      "lat": 59.1841,
-      "lon": 10.40582,
-      "elevation": null,
+      "lat": 59.183346,
+      "lon": 10.405103,
+      "elevation": 190,
       "country": "NO",
-      "municipality": null,
+      "municipality": "Torød",
       "scheduledService": "no"
     }
   ]

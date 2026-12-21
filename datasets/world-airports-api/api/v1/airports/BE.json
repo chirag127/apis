@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 217,
+  "count": 218,
   "records": [
     {
       "ident": "BE-0001",
@@ -1157,6 +1157,19 @@
       "elevation": null,
       "country": "BE",
       "municipality": "Erquelinnes",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "BE-0091",
+      "iata": null,
+      "icao": null,
+      "name": "EBVT",
+      "type": "closed",
+      "lat": 49.543,
+      "lon": 5.5732,
+      "elevation": null,
+      "country": "BE",
+      "municipality": "Virton",
       "scheduledService": "no"
     },
     {

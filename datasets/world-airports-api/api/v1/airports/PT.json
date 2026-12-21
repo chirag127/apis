@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 240,
+  "count": 241,
   "records": [
     {
       "ident": "ES-0025",
@@ -3120,6 +3120,19 @@
       "elevation": 13,
       "country": "PT",
       "municipality": "Setúbal",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "PT-0168",
+      "iata": null,
+      "icao": null,
+      "name": "Troia Naval Base Heliport",
+      "type": "heliport",
+      "lat": 38.473402,
+      "lon": -8.872302,
+      "elevation": 34,
+      "country": "PT",
+      "municipality": "Soltroia",
       "scheduledService": "no"
     }
   ]

@@ -3010,11 +3010,10 @@
       "callingCode": 886,
       "nationalPrefix": "0",
       "digits": [
-        8,
-        9
+        11
       ],
-      "digitsMin": 8,
-      "digitsMax": 9,
+      "digitsMin": 11,
+      "digitsMax": 11,
       "exampleNumber": "221234567",
       "nationalFormat": "2 2123 4567",
       "internationalFormat": "2 2123 4567"

@@ -20169,13 +20169,13 @@
       "ident": "LFIL",
       "iata": null,
       "icao": null,
-      "name": "Rion Des Landes Airfield",
+      "name": "Rion des Landes Airfield",
       "type": "small_airport",
-      "lat": 43.915798,
-      "lon": -0.949167,
+      "lat": 43.912202,
+      "lon": -0.96792,
       "elevation": 256,
       "country": "FR",
-      "municipality": null,
+      "municipality": "Rion-des-Landes, Landes",
       "scheduledService": "no"
     },
     {
@@ -20234,13 +20234,13 @@
       "ident": "LFIT",
       "iata": null,
       "icao": null,
-      "name": "Aérodrome de Toulouse Bourg-Saint-Bernard",
+      "name": "Toulouse - Bourg-Saint-Bernard Aerodrome",
       "type": "small_airport",
       "lat": 43.612202,
       "lon": 1.72528,
       "elevation": 525,
       "country": "FR",
-      "municipality": null,
+      "municipality": "Bourg-Saint-Bernard, Haute-Garonne",
       "scheduledService": "no"
     },
     {

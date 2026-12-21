@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 86368,
+  "count": 86585,
   "countries": [
     {
       "country": "AD",
@@ -65,7 +65,7 @@
     {
       "country": "AU",
       "file": "airports/AU.json",
-      "count": 2795
+      "count": 2796
     },
     {
       "country": "AW",
@@ -95,7 +95,7 @@
     {
       "country": "BE",
       "file": "airports/BE.json",
-      "count": 217
+      "count": 218
     },
     {
       "country": "BF",
@@ -140,7 +140,7 @@
     {
       "country": "BO",
       "file": "airports/BO.json",
-      "count": 220
+      "count": 223
     },
     {
       "country": "BQ",
@@ -150,7 +150,7 @@
     {
       "country": "BR",
       "file": "airports/BR.json",
-      "count": 8128
+      "count": 8154
     },
     {
       "country": "BS",
@@ -180,7 +180,7 @@
     {
       "country": "CA",
       "file": "airports/CA.json",
-      "count": 3369
+      "count": 3481
     },
     {
       "country": "CC",
@@ -230,7 +230,7 @@
     {
       "country": "CN",
       "file": "airports/CN.json",
-      "count": 789
+      "count": 790
     },
     {
       "country": "CO",
@@ -245,7 +245,7 @@
     {
       "country": "CU",
       "file": "airports/CU.json",
-      "count": 157
+      "count": 158
     },
     {
       "country": "CV",
@@ -300,7 +300,7 @@
     {
       "country": "DZ",
       "file": "airports/DZ.json",
-      "count": 116
+      "count": 117
     },
     {
       "country": "EC",
@@ -375,7 +375,7 @@
     {
       "country": "GB",
       "file": "airports/GB.json",
-      "count": 1612
+      "count": 1616
     },
     {
       "country": "GD",
@@ -385,7 +385,7 @@
     {
       "country": "GE",
       "file": "airports/GE.json",
-      "count": 55
+      "count": 56
     },
     {
       "country": "GF",
@@ -435,7 +435,7 @@
     {
       "country": "GR",
       "file": "airports/GR.json",
-      "count": 169
+      "count": 170
     },
     {
       "country": "GS",
@@ -540,7 +540,7 @@
     {
       "country": "IT",
       "file": "airports/IT.json",
-      "count": 1158
+      "count": 1159
     },
     {
       "country": "JE",
@@ -850,12 +850,12 @@
     {
       "country": "OM",
       "file": "airports/OM.json",
-      "count": 62
+      "count": 63
     },
     {
       "country": "PA",
       "file": "airports/PA.json",
-      "count": 91
+      "count": 90
     },
     {
       "country": "PE",
@@ -865,7 +865,7 @@
     {
       "country": "PF",
       "file": "airports/PF.json",
-      "count": 59
+      "count": 62
     },
     {
       "country": "PG",
@@ -885,7 +885,7 @@
     {
       "country": "PL",
       "file": "airports/PL.json",
-      "count": 403
+      "count": 404
     },
     {
       "country": "PM",
@@ -905,7 +905,7 @@
     {
       "country": "PT",
       "file": "airports/PT.json",
-      "count": 240
+      "count": 241
     },
     {
       "country": "PW",
@@ -930,7 +930,7 @@
     {
       "country": "RO",
       "file": "airports/RO.json",
-      "count": 215
+      "count": 216
     },
     {
       "country": "RS",
@@ -940,7 +940,7 @@
     {
       "country": "RU",
       "file": "airports/RU.json",
-      "count": 1849
+      "count": 1855
     },
     {
       "country": "RW",
@@ -965,7 +965,7 @@
     {
       "country": "SD",
       "file": "airports/SD.json",
-      "count": 58
+      "count": 59
     },
     {
       "country": "SE",
@@ -1100,7 +1100,7 @@
     {
       "country": "TR",
       "file": "airports/TR.json",
-      "count": 444
+      "count": 449
     },
     {
       "country": "TT",
@@ -1140,7 +1140,7 @@
     {
       "country": "US",
       "file": "airports/US.json",
-      "count": 32709
+      "count": 32751
     },
     {
       "country": "UY",
@@ -1150,7 +1150,7 @@
     {
       "country": "UZ",
       "file": "airports/UZ.json",
-      "count": 195
+      "count": 199
     },
     {
       "country": "VA",

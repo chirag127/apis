@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 58,
+  "count": 59,
   "records": [
     {
       "ident": "ADV",
@@ -754,6 +754,19 @@
       "elevation": 1322,
       "country": "SD",
       "municipality": "Wad Madani",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "SD-0031",
+      "iata": null,
+      "icao": null,
+      "name": "Jabal Awliya Heliport",
+      "type": "heliport",
+      "lat": 15.210278,
+      "lon": 32.508846,
+      "elevation": 1256,
+      "country": "SD",
+      "municipality": "Al Gutaina",
       "scheduledService": "no"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 62,
+  "count": 63,
   "records": [
     {
       "ident": "BJQ",
@@ -31,11 +31,11 @@
     {
       "ident": "OM-0002",
       "iata": "AOM",
-      "icao": null,
+      "icao": "OOAD",
       "name": "Adam Airport",
       "type": "small_airport",
-      "lat": 22.4919444444,
-      "lon": 57.3838888889,
+      "lat": 22.491944,
+      "lon": 57.383889,
       "elevation": 1075,
       "country": "OM",
       "municipality": "Adam",
@@ -551,7 +551,7 @@
     {
       "ident": "OOBB",
       "iata": null,
-      "icao": null,
+      "icao": "OOBB",
       "name": "Butabul Airport",
       "type": "small_airport",
       "lat": 21.178,
@@ -616,7 +616,7 @@
     {
       "ident": "OOIA",
       "iata": null,
-      "icao": null,
+      "icao": "OOIA",
       "name": "Ibra Airport",
       "type": "small_airport",
       "lat": 22.732778,
@@ -629,7 +629,7 @@
     {
       "ident": "OOII",
       "iata": null,
-      "icao": null,
+      "icao": "OOII",
       "name": "Ibri Airport",
       "type": "small_airport",
       "lat": 23.18626,
@@ -642,7 +642,7 @@
     {
       "ident": "OOIZ",
       "iata": null,
-      "icao": null,
+      "icao": "OOIZ",
       "name": "Izki Air Base",
       "type": "small_airport",
       "lat": 22.892627,
@@ -663,6 +663,19 @@
       "elevation": 560,
       "country": "OM",
       "municipality": "Duqm",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "OOJN",
+      "iata": null,
+      "icao": "OOJN",
+      "name": "Jarf North Airfield",
+      "type": "small_airport",
+      "lat": 18.212419,
+      "lon": 55.671394,
+      "elevation": 823,
+      "country": "OM",
+      "municipality": null,
       "scheduledService": "no"
     },
     {
@@ -748,7 +761,7 @@
       "iata": "OHS",
       "icao": "OOSH",
       "name": "Suhar International Airport",
-      "type": "large_airport",
+      "type": "medium_airport",
       "lat": 24.38604,
       "lon": 56.62541,
       "elevation": 20,
@@ -759,7 +772,7 @@
     {
       "ident": "OOSQ",
       "iata": null,
-      "icao": null,
+      "icao": "OOSQ",
       "name": "Saiq Airport",
       "type": "small_airport",
       "lat": 23.075545,

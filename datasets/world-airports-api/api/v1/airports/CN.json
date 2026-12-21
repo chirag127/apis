@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 789,
+  "count": 790,
   "records": [
     {
       "ident": "AEQ",
@@ -5074,29 +5074,29 @@
     },
     {
       "ident": "CN-0418",
-      "iata": null,
-      "icao": null,
-      "name": "Hohhot Shengle International Airport (under construction)",
-      "type": "medium_airport",
-      "lat": 40.480965,
-      "lon": 111.575174,
-      "elevation": null,
+      "iata": "HET",
+      "icao": "ZBHH",
+      "name": "Hohhot Shengle International Airport",
+      "type": "large_airport",
+      "lat": 40.479722,
+      "lon": 111.573056,
+      "elevation": 3407,
       "country": "CN",
       "municipality": "Hohhot",
-      "scheduledService": "no"
+      "scheduledService": "yes"
     },
     {
       "ident": "CN-0419",
-      "iata": null,
-      "icao": null,
-      "name": "Zaozhuang Yiyun Airport (under construction)",
+      "iata": "ZZH",
+      "icao": "ZSZF",
+      "name": "Zaozhuang Yiyun Airport",
       "type": "small_airport",
       "lat": 34.9074,
       "lon": 117.408,
-      "elevation": null,
+      "elevation": 629,
       "country": "CN",
       "municipality": "Zaozhuang",
-      "scheduledService": "no"
+      "scheduledService": "yes"
     },
     {
       "ident": "CN-0420",
@@ -6373,6 +6373,19 @@
       "scheduledService": "no"
     },
     {
+      "ident": "CN-0518",
+      "iata": null,
+      "icao": null,
+      "name": "Huangpu GHM Heliport",
+      "type": "heliport",
+      "lat": 23.05483,
+      "lon": 113.525254,
+      "elevation": 4,
+      "country": "CN",
+      "municipality": "Guangzhou",
+      "scheduledService": "no"
+    },
+    {
       "ident": "CN-JNZ",
       "iata": null,
       "icao": null,
@@ -6738,16 +6751,16 @@
     },
     {
       "ident": "ZBHH",
-      "iata": "HET",
-      "icao": "ZBHH",
+      "iata": null,
+      "icao": null,
       "name": "Hohhot Baita International Airport",
-      "type": "large_airport",
+      "type": "closed",
       "lat": 40.849658,
       "lon": 111.824598,
       "elevation": 3556,
       "country": "CN",
       "municipality": "Hohhot",
-      "scheduledService": "yes"
+      "scheduledService": "no"
     },
     {
       "ident": "ZBHZ",

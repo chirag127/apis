@@ -735,7 +735,7 @@
       "iata": "EAX",
       "icao": "SMEG",
       "name": "Eduard Alexander Gummels Airport",
-      "type": "small_airport",
+      "type": "medium_airport",
       "lat": 5.863807,
       "lon": -55.189504,
       "elevation": 49,

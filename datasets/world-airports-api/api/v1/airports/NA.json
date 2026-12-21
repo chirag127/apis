@@ -1122,7 +1122,7 @@
     },
     {
       "ident": "FYOS",
-      "iata": "OHI",
+      "iata": null,
       "icao": "FYOS",
       "name": "Oshakati Airport",
       "type": "small_airport",

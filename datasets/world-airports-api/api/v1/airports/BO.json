@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 220,
+  "count": 223,
   "records": [
     {
       "ident": "BO-0003",
@@ -1121,6 +1121,19 @@
       "scheduledService": "no"
     },
     {
+      "ident": "SLFN",
+      "iata": null,
+      "icao": "SLFN",
+      "name": "Finlandia Airport",
+      "type": "small_airport",
+      "lat": -14.616133,
+      "lon": -65.142158,
+      "elevation": 473,
+      "country": "BO",
+      "municipality": "Finlandia",
+      "scheduledService": "no"
+    },
+    {
       "ident": "SLFO",
       "iata": null,
       "icao": null,
@@ -1144,6 +1157,19 @@
       "elevation": 574,
       "country": "BO",
       "municipality": "Moxos",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "SLGG",
+      "iata": null,
+      "icao": "SLGG",
+      "name": "Guayabas Guayacanes BBA Airstrip",
+      "type": "small_airport",
+      "lat": -17.230857,
+      "lon": -62.200182,
+      "elevation": 835,
+      "country": "BO",
+      "municipality": "Ñuflo Chávez",
       "scheduledService": "no"
     },
     {
@@ -1279,7 +1305,7 @@
     {
       "ident": "SLHT",
       "iata": null,
-      "icao": null,
+      "icao": "SLHT",
       "name": "Transierra Helipuerto",
       "type": "heliport",
       "lat": -21.3385,
@@ -1383,11 +1409,11 @@
     {
       "ident": "SLIZ",
       "iata": null,
-      "icao": null,
+      "icao": "SLIZ",
       "name": "Izozog Airport",
       "type": "small_airport",
-      "lat": -18.663834,
-      "lon": -63.002335,
+      "lat": -18.670784,
+      "lon": -63.002003,
       "elevation": 1082,
       "country": "BO",
       "municipality": "Cordillera",
@@ -2444,6 +2470,19 @@
       "elevation": 12530,
       "country": "BO",
       "municipality": "Oruro",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "SLTP",
+      "iata": null,
+      "icao": "SLTP",
+      "name": "Tarope Airstrip",
+      "type": "small_airport",
+      "lat": -17.050793,
+      "lon": -62.252038,
+      "elevation": 826,
+      "country": "BO",
+      "municipality": "Ñuflo de Chávez",
       "scheduledService": "no"
     },
     {

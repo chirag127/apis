@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 403,
+  "count": 404,
   "records": [
     {
       "ident": "EPAR",
@@ -5239,6 +5239,19 @@
       "elevation": null,
       "country": "PL",
       "municipality": "Chmielów",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "PL-0295",
+      "iata": null,
+      "icao": null,
+      "name": "Pojezierce Airstrip",
+      "type": "small_airport",
+      "lat": 53.92683,
+      "lon": 20.02885,
+      "elevation": null,
+      "country": "PL",
+      "municipality": null,
       "scheduledService": "no"
     }
   ]

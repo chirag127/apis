@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 157,
+  "count": 158,
   "records": [
     {
       "ident": "CU-0001",
@@ -1508,6 +1508,19 @@
       "elevation": null,
       "country": "CU",
       "municipality": "Bayamo",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "CU-0117",
+      "iata": null,
+      "icao": null,
+      "name": "Base aérea Che Guevara de Holguín",
+      "type": "closed",
+      "lat": 20.699269,
+      "lon": -76.328958,
+      "elevation": null,
+      "country": "CU",
+      "municipality": "Holguin",
       "scheduledService": "no"
     },
     {
