@@ -1891,13 +1891,13 @@
       "ident": "FR-0146",
       "iata": null,
       "icao": null,
-      "name": "Hôpital de Saint-Lo Heliport",
+      "name": "Saint-Lô Hospital Heliport",
       "type": "heliport",
-      "lat": 49.10527801513672,
-      "lon": -1.1061110496520996,
+      "lat": 49.104642,
+      "lon": -1.107429,
       "elevation": 131,
       "country": "FR",
-      "municipality": "Saint-Lo",
+      "municipality": "Saint-Lô, Manche",
       "scheduledService": "no"
     },
     {

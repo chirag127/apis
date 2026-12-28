@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 81,
+  "count": 83,
   "records": [
     {
       "ident": "HL50",
@@ -1027,6 +1027,32 @@
       "elevation": null,
       "country": "LY",
       "municipality": null,
+      "scheduledService": "no"
+    },
+    {
+      "ident": "LY-0022",
+      "iata": null,
+      "icao": null,
+      "name": "Martuba Heliport",
+      "type": "heliport",
+      "lat": 32.568828,
+      "lon": 22.764527,
+      "elevation": 1050,
+      "country": "LY",
+      "municipality": "Martuba",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "LY-0023",
+      "iata": null,
+      "icao": null,
+      "name": "Martuba Heliport",
+      "type": "heliport",
+      "lat": 32.568828,
+      "lon": 22.764527,
+      "elevation": 1050,
+      "country": "LY",
+      "municipality": "Martuba",
       "scheduledService": "no"
     },
     {

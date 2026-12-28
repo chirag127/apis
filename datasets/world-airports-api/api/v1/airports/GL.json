@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 91,
+  "count": 92,
   "records": [
     {
       "ident": "BGAA",
@@ -1145,6 +1145,19 @@
       "country": "GL",
       "municipality": "Pituffik",
       "scheduledService": "no"
+    },
+    {
+      "ident": "GL-0021",
+      "iata": "XXX",
+      "icao": "XXXX",
+      "name": "North Pole Santa Airport",
+      "type": "large_airport",
+      "lat": 90,
+      "lon": 0,
+      "elevation": null,
+      "country": "GL",
+      "municipality": "North Pole",
+      "scheduledService": "yes"
     },
     {
       "ident": "GL-QCU",

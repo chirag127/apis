@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 652,
+  "count": 658,
   "records": [
     {
       "ident": "ABP",
@@ -2514,7 +2514,7 @@
     {
       "ident": "AYLY",
       "iata": null,
-      "icao": null,
+      "icao": "AYLY",
       "name": "Myola Airstrip",
       "type": "small_airport",
       "lat": -9.151573,
@@ -2527,11 +2527,11 @@
     {
       "ident": "AYLZ",
       "iata": null,
-      "icao": null,
+      "icao": "AYLZ",
       "name": "Slai Airstrip",
       "type": "small_airport",
-      "lat": -4.0322,
-      "lon": 143.1831,
+      "lat": -4.032647,
+      "lon": 143.185238,
       "elevation": 77,
       "country": "PG",
       "municipality": "Slai",
@@ -2592,7 +2592,7 @@
     {
       "ident": "AYMF",
       "iata": null,
-      "icao": null,
+      "icao": "AYMF",
       "name": "Maimafu Airstrip",
       "type": "small_airport",
       "lat": -6.503221,
@@ -2605,7 +2605,7 @@
     {
       "ident": "AYMG",
       "iata": null,
-      "icao": null,
+      "icao": "AYMG",
       "name": "Magleri Airstrip",
       "type": "small_airport",
       "lat": -4.052061,
@@ -2657,7 +2657,7 @@
     {
       "ident": "AYMK",
       "iata": null,
-      "icao": null,
+      "icao": "AYMK",
       "name": "Mok Airport",
       "type": "small_airport",
       "lat": -5.730238,
@@ -2964,6 +2964,19 @@
       "elevation": 1044,
       "country": "PG",
       "municipality": "Namudi",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "AYNK",
+      "iata": null,
+      "icao": "AYNK",
+      "name": "Nomaneneng Airstrip",
+      "type": "small_airport",
+      "lat": -6.416309,
+      "lon": 147.324785,
+      "elevation": 1697,
+      "country": "PG",
+      "municipality": "Nomaneneng",
       "scheduledService": "no"
     },
     {
@@ -3514,7 +3527,7 @@
     },
     {
       "ident": "AYPU",
-      "iata": "WLU",
+      "iata": null,
       "icao": null,
       "name": "Walluanda Airport",
       "type": "small_airport",
@@ -3838,6 +3851,19 @@
       "scheduledService": "no"
     },
     {
+      "ident": "AYRQ",
+      "iata": null,
+      "icao": "AYRQ",
+      "name": "Rum Airstrip",
+      "type": "small_airport",
+      "lat": -5.378165,
+      "lon": 143.999495,
+      "elevation": 3847,
+      "country": "PG",
+      "municipality": "Rum",
+      "scheduledService": "no"
+    },
+    {
       "ident": "AYRR",
       "iata": null,
       "icao": null,
@@ -3861,6 +3887,19 @@
       "elevation": 60,
       "country": "PG",
       "municipality": "Kirinbit",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "AYRU",
+      "iata": null,
+      "icao": "AYRU",
+      "name": "Noru Airstrip",
+      "type": "small_airport",
+      "lat": -6.599076,
+      "lon": 144.643462,
+      "elevation": 3690,
+      "country": "PG",
+      "municipality": "Noru",
       "scheduledService": "no"
     },
     {
@@ -5372,6 +5411,19 @@
       "scheduledService": "no"
     },
     {
+      "ident": "AYYF",
+      "iata": null,
+      "icao": "AYYF",
+      "name": "Yamuk Airstrip",
+      "type": "small_airport",
+      "lat": -4.068393,
+      "lon": 143.198853,
+      "elevation": 55,
+      "country": "PG",
+      "municipality": "Yamuk",
+      "scheduledService": "no"
+    },
+    {
       "ident": "AYYG",
       "iata": null,
       "icao": null,
@@ -5382,6 +5434,19 @@
       "elevation": 230,
       "country": "PG",
       "municipality": "Yemin",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "AYYH",
+      "iata": null,
+      "icao": "AYYH",
+      "name": "Yanebi Airstrip",
+      "type": "small_airport",
+      "lat": -3.522341,
+      "lon": 141.46248,
+      "elevation": 384,
+      "country": "PG",
+      "municipality": null,
       "scheduledService": "no"
     },
     {
@@ -5564,6 +5629,19 @@
       "elevation": 4870,
       "country": "PG",
       "municipality": "Yawan",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "AYYX",
+      "iata": null,
+      "icao": "AYYX",
+      "name": "Yalum Airstrip",
+      "type": "small_airport",
+      "lat": -5.272275,
+      "lon": 143.281847,
+      "elevation": 5755,
+      "country": "PG",
+      "municipality": "Yalum",
       "scheduledService": "no"
     },
     {
@@ -7739,10 +7817,10 @@
     },
     {
       "ident": "PG-0129",
-      "iata": null,
+      "iata": "KTK",
       "icao": null,
-      "name": "Kunua Airport",
-      "type": "closed",
+      "name": "Kunua Airport [CLOSED]",
+      "type": "small_airport",
       "lat": -5.7828,
       "lon": 154.74,
       "elevation": 60,
@@ -7793,7 +7871,7 @@
       "ident": "PG-0133",
       "iata": null,
       "icao": null,
-      "name": "Omkalai Airport",
+      "name": "Omkalai Airport [CLOSED]",
       "type": "closed",
       "lat": -6.179,
       "lon": 144.96,
@@ -8064,10 +8142,10 @@
     },
     {
       "ident": "PG-0154",
-      "iata": null,
+      "iata": "USO",
       "icao": null,
-      "name": "Usino Airport",
-      "type": "closed",
+      "name": "Usino Airport [CLOSED]",
+      "type": "small_airport",
       "lat": -5.5276,
       "lon": 145.371,
       "elevation": 430,
@@ -8077,10 +8155,10 @@
     },
     {
       "ident": "PG-0155",
-      "iata": null,
+      "iata": "GRH",
       "icao": null,
-      "name": "Garuahi Airport",
-      "type": "closed",
+      "name": "Garuahi Airport [CLOSED]",
+      "type": "small_airport",
       "lat": -10.225149,
       "lon": 150.487667,
       "elevation": 50,
@@ -8103,10 +8181,10 @@
     },
     {
       "ident": "PG-0157",
-      "iata": null,
+      "iata": "LHP",
       "icao": null,
-      "name": "Lehu Airport",
-      "type": "closed",
+      "name": "Lehu Airport [CLOSED]",
+      "type": "small_airport",
       "lat": -6.527493,
       "lon": 155.712442,
       "elevation": 1770,

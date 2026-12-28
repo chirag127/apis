@@ -343,7 +343,7 @@
     {
       "ident": "EGCB",
       "iata": null,
-      "icao": null,
+      "icao": "EGCB",
       "name": "Manchester Barton Aerodrome",
       "type": "small_airport",
       "lat": 53.471699,

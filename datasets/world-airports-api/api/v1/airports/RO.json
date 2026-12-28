@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 216,
+  "count": 217,
   "records": [
     {
       "ident": "LR79",
@@ -2808,6 +2808,19 @@
       "elevation": 390,
       "country": "RO",
       "municipality": "Poienarii Burchii",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "RO-0182",
+      "iata": null,
+      "icao": null,
+      "name": "Holbina Trei Bibani Helipad",
+      "type": "heliport",
+      "lat": 44.87642,
+      "lon": 29.101927,
+      "elevation": null,
+      "country": "RO",
+      "municipality": "Murughiol",
       "scheduledService": "no"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 404,
+  "count": 405,
   "records": [
     {
       "ident": "EPAR",
@@ -5252,6 +5252,19 @@
       "elevation": null,
       "country": "PL",
       "municipality": null,
+      "scheduledService": "no"
+    },
+    {
+      "ident": "PL-0296",
+      "iata": null,
+      "icao": null,
+      "name": "Skępe-Boguchwała",
+      "type": "small_airport",
+      "lat": 52.8304,
+      "lon": 19.3869,
+      "elevation": 340,
+      "country": "PL",
+      "municipality": "Skępe",
       "scheduledService": "no"
     }
   ]

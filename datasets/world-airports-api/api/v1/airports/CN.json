@@ -9201,7 +9201,7 @@
       "type": "medium_airport",
       "lat": 29.030357,
       "lon": 105.468407,
-      "elevation": null,
+      "elevation": 1067,
       "country": "CN",
       "municipality": "Luzhou (Yunlong)",
       "scheduledService": "yes"

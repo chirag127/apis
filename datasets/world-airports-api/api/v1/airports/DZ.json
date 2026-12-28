@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 117,
+  "count": 119,
   "records": [
     {
       "ident": "DA10",
@@ -1521,6 +1521,32 @@
       "elevation": 430,
       "country": "DZ",
       "municipality": null,
+      "scheduledService": "no"
+    },
+    {
+      "ident": "DZ-0058",
+      "iata": null,
+      "icao": null,
+      "name": "Djanet Heliport",
+      "type": "heliport",
+      "lat": 24.507385,
+      "lon": 9.498468,
+      "elevation": 3339,
+      "country": "DZ",
+      "municipality": "Djanet",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "DZ-0059",
+      "iata": null,
+      "icao": null,
+      "name": "Blida Military Hospital Heliport",
+      "type": "heliport",
+      "lat": 36.465593,
+      "lon": 2.797227,
+      "elevation": 616,
+      "country": "DZ",
+      "municipality": "Blida",
       "scheduledService": "no"
     }
   ]

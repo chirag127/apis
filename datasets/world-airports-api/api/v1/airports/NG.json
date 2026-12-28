@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 69,
+  "count": 70,
   "records": [
     {
       "ident": "DMDM",
@@ -884,6 +884,19 @@
       "elevation": 85,
       "country": "NG",
       "municipality": "Victoria Island, Lagos",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "NG-0029",
+      "iata": null,
+      "icao": null,
+      "name": "National Defence Academy Heliport",
+      "type": "heliport",
+      "lat": 10.613992,
+      "lon": 7.365102,
+      "elevation": 2101,
+      "country": "NG",
+      "municipality": "Kaduna",
       "scheduledService": "no"
     },
     {

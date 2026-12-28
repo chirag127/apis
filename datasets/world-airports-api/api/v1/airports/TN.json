@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 25,
+  "count": 26,
   "records": [
     {
       "ident": "DT70",
@@ -138,8 +138,8 @@
       "icao": "DTTJ",
       "name": "Djerba Zarzis International Airport",
       "type": "large_airport",
-      "lat": 33.873719,
-      "lon": 10.7773,
+      "lat": 33.875495,
+      "lon": 10.777084,
       "elevation": 19,
       "country": "TN",
       "municipality": "Mellita",
@@ -325,6 +325,19 @@
       "elevation": 62,
       "country": "TN",
       "municipality": "Utique",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "TN-0012",
+      "iata": null,
+      "icao": null,
+      "name": "Soliman Airstrip",
+      "type": "small_airport",
+      "lat": 36.708977,
+      "lon": 10.448756,
+      "elevation": 4,
+      "country": "TN",
+      "municipality": "Soliman",
       "scheduledService": "no"
     }
   ]

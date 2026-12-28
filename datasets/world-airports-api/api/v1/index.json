@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 86585,
+  "count": 86614,
   "countries": [
     {
       "country": "AD",
@@ -300,7 +300,7 @@
     {
       "country": "DZ",
       "file": "airports/DZ.json",
-      "count": 117
+      "count": 119
     },
     {
       "country": "EC",
@@ -410,7 +410,7 @@
     {
       "country": "GL",
       "file": "airports/GL.json",
-      "count": 91
+      "count": 92
     },
     {
       "country": "GM",
@@ -670,7 +670,7 @@
     {
       "country": "LY",
       "file": "airports/LY.json",
-      "count": 81
+      "count": 83
     },
     {
       "country": "MA",
@@ -810,7 +810,7 @@
     {
       "country": "NG",
       "file": "airports/NG.json",
-      "count": 69
+      "count": 70
     },
     {
       "country": "NI",
@@ -870,7 +870,7 @@
     {
       "country": "PG",
       "file": "airports/PG.json",
-      "count": 652
+      "count": 658
     },
     {
       "country": "PH",
@@ -885,7 +885,7 @@
     {
       "country": "PL",
       "file": "airports/PL.json",
-      "count": 404
+      "count": 405
     },
     {
       "country": "PM",
@@ -930,7 +930,7 @@
     {
       "country": "RO",
       "file": "airports/RO.json",
-      "count": 216
+      "count": 217
     },
     {
       "country": "RS",
@@ -1090,7 +1090,7 @@
     {
       "country": "TN",
       "file": "airports/TN.json",
-      "count": 25
+      "count": 26
     },
     {
       "country": "TO",
@@ -1125,7 +1125,7 @@
     {
       "country": "UA",
       "file": "airports/UA.json",
-      "count": 298
+      "count": 306
     },
     {
       "country": "UG",
@@ -1140,7 +1140,7 @@
     {
       "country": "US",
       "file": "airports/US.json",
-      "count": 32751
+      "count": 32753
     },
     {
       "country": "UY",
@@ -1230,7 +1230,7 @@
     {
       "country": "ZW",
       "file": "airports/ZW.json",
-      "count": 167
+      "count": 171
     },
     {
       "country": "ZZ",

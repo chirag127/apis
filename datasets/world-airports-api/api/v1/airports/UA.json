@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://davidmegginson.github.io/ourairports-data/airports.csv",
-  "count": 298,
+  "count": 306,
   "records": [
     {
       "ident": "BY-0011",
@@ -268,9 +268,9 @@
       "icao": null,
       "name": "Bagerovo Air Base",
       "type": "closed",
-      "lat": 45.407001,
-      "lon": 36.244999,
-      "elevation": null,
+      "lat": 45.408871,
+      "lon": 36.246065,
+      "elevation": 344,
       "country": "UA",
       "municipality": "Bagerovo",
       "scheduledService": "no"
@@ -304,7 +304,7 @@
     {
       "ident": "UA-0022",
       "iata": null,
-      "icao": "UKKA",
+      "icao": null,
       "name": "Kacha Air Base",
       "type": "medium_airport",
       "lat": 44.779764,
@@ -668,7 +668,7 @@
     {
       "ident": "UA-0050",
       "iata": "KHU",
-      "icao": null,
+      "icao": "UKHK",
       "name": "Kakhnovka Airfield",
       "type": "small_airport",
       "lat": 49.136799,
@@ -2401,8 +2401,8 @@
       "name": "Balabyne Airfield",
       "type": "closed",
       "lat": 47.768436,
-      "lon": 35.2604,
-      "elevation": null,
+      "lon": 35.260399,
+      "elevation": 292,
       "country": "UA",
       "municipality": "Balabyne, Zaporizhzhia Raion",
       "scheduledService": "no"
@@ -2930,7 +2930,7 @@
     {
       "ident": "UA-9873",
       "iata": null,
-      "icao": null,
+      "icao": "UKBE",
       "name": "Pekari Heliport",
       "type": "heliport",
       "lat": 49.69717,
@@ -3253,6 +3253,84 @@
       "scheduledService": "no"
     },
     {
+      "ident": "UA-9898",
+      "iata": null,
+      "icao": null,
+      "name": "Khlystunivka Airfield",
+      "type": "closed",
+      "lat": 49.218889,
+      "lon": 31.40695,
+      "elevation": 648,
+      "country": "UA",
+      "municipality": "Khlystunivka",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "UA-9899",
+      "iata": null,
+      "icao": null,
+      "name": "Bohdanivka Airfield",
+      "type": "closed",
+      "lat": 48.285254,
+      "lon": 35.919782,
+      "elevation": 395,
+      "country": "UA",
+      "municipality": "Bohdanivka",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "UA-9900",
+      "iata": null,
+      "icao": null,
+      "name": "Ukrainske Airfield",
+      "type": "closed",
+      "lat": 48.51903,
+      "lon": 36.567101,
+      "elevation": 521,
+      "country": "UA",
+      "municipality": "Ukrainske",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "UA-9901",
+      "iata": null,
+      "icao": null,
+      "name": "Alchevsk Heliport",
+      "type": "closed",
+      "lat": 48.459256,
+      "lon": 38.855291,
+      "elevation": 786,
+      "country": "UA",
+      "municipality": "Alchevsk",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "UA-9902",
+      "iata": null,
+      "icao": null,
+      "name": "Aleksandrovka Airfield",
+      "type": "closed",
+      "lat": 46.10429,
+      "lon": 33.502068,
+      "elevation": 11,
+      "country": "UA",
+      "municipality": "Aleksandrovka",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "UA-9903",
+      "iata": null,
+      "icao": null,
+      "name": "Bakhmut/Artemivsk Airfield",
+      "type": "closed",
+      "lat": 48.568172,
+      "lon": 37.945233,
+      "elevation": 637,
+      "country": "UA",
+      "municipality": "Bakhmut",
+      "scheduledService": "no"
+    },
+    {
       "ident": "UK59",
       "iata": null,
       "icao": null,
@@ -3463,7 +3541,7 @@
     {
       "ident": "UKFW",
       "iata": null,
-      "icao": null,
+      "icao": "UKFW",
       "name": "Zavodskoe Airfield",
       "type": "small_airport",
       "lat": 44.916281,
@@ -3502,7 +3580,7 @@
     {
       "ident": "UKHD",
       "iata": null,
-      "icao": null,
+      "icao": "UKHD",
       "name": "Kharkiv North Airport",
       "type": "small_airport",
       "lat": 50.024675,
@@ -3619,7 +3697,7 @@
     {
       "ident": "UKKM",
       "iata": null,
-      "icao": null,
+      "icao": "UKKM",
       "name": "Hostomel Airport",
       "type": "medium_airport",
       "lat": 50.6035,
@@ -3632,7 +3710,7 @@
     {
       "ident": "UKKO",
       "iata": null,
-      "icao": null,
+      "icao": "UKKO",
       "name": "Ozerne Air Base",
       "type": "medium_airport",
       "lat": 50.158298,
@@ -3653,6 +3731,19 @@
       "elevation": null,
       "country": "UA",
       "municipality": "Zhytomyr",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "UKKY",
+      "iata": null,
+      "icao": null,
+      "name": "Aleksandriya Airfield",
+      "type": "closed",
+      "lat": 48.707797,
+      "lon": 33.116876,
+      "elevation": 497,
+      "country": "UA",
+      "municipality": "Aleksandriya",
       "scheduledService": "no"
     },
     {
@@ -3861,6 +3952,19 @@
       "elevation": 961,
       "country": "UA",
       "municipality": "Vinnitsa",
+      "scheduledService": "no"
+    },
+    {
+      "ident": "UPKM",
+      "iata": null,
+      "icao": null,
+      "name": "Yakymivka Airfield",
+      "type": "closed",
+      "lat": 46.709717,
+      "lon": 35.145302,
+      "elevation": 69,
+      "country": "UA",
+      "municipality": "Yakymivka",
       "scheduledService": "no"
     },
     {
